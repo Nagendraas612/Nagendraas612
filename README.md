@@ -6,7 +6,7 @@
 
 [🌐 Portfolio](https://nagendraas.vercel.app/) •
 [💼 LinkedIn](https://linkedin.com/in/nagendraas612) •
-[📧 G-mail](nagendraas.engineer@gmailcom)•
+[📧 Gmail](mailto:nagendraas.engineer@gmail.com)
 
 </div>
 
@@ -24,20 +24,46 @@ I'm currently open to **freelance opportunities** and collaborations involving w
 
 ## 🚀 Featured Projects
 
-### 🌐 Portfolio Website
-A modern portfolio built with Next.js, React, TypeScript, and Sanity CMS featuring dynamic content management, smooth animations, Google Authentication, and optimized performance.
+### 🎨 Kalaa Bhadra
+A live fine-art marketplace connecting artists with buyers — artist studios, artwork listings, custom orders, online payments and courier dispatch, running in production with real creators and real orders.
 
-🔗 https://nagendraas.vercel.app/
+**Tech:** Next.js, React, TypeScript, PostgreSQL, Prisma, Razorpay, Shiprocket
 
----
-
-### 📸 FaceFetch
-An AI-powered event photo search platform that helps users quickly find their photos without manually scrolling through large image collections.
+🔗 https://kalaabhadra.com
 
 ---
 
 ### 🪑 Seating Arrangement System
-A web application developed to simplify examination seating allocation and management for educational institutions.
+An exam seating allocation module built for our AI & ML department — it generates seating layouts for internal exams, attendance sheets and notice-board PDFs. It will sit inside the department's common login system.
+
+**Tech:** React, Vite, Node.js, Express, PostgreSQL
+
+🔗 https://github.com/Nagendraas612/Seating
+
+---
+
+### 🌊 Vector Flow — Club Website
+The live website of Vector Flow, the CSE (AI & ML) club at VVCE — college-email sign-in, event registration with manual UPI payment verification, and certificates for participants marked present. Built with the club team.
+
+**Tech:** Next.js, React, JavaScript, PostgreSQL, Google OAuth
+
+🔗 https://vector-flow-club.vercel.app
+
+---
+
+### 📸 FaceFetch
+A selfie-based event photo discovery platform — upload a selfie and instantly find your photos from an event, instead of scrolling through thousands of images. Hackathon first prize.
+
+**Tech:** Python, FastAPI, dlib face embeddings, MongoDB, Google OAuth, Google Drive
+
+🔗 https://github.com/Nagendraas612/FaceFetch
+
+---
+
+### 🌐 Portfolio Website
+A modern portfolio built with Next.js, React, TypeScript, and Sanity CMS featuring dynamic content management, smooth animations, Google Authentication, and optimized performance.
+
+🔗 https://nagendraas.vercel.app/
 
 ---
 
@@ -47,16 +73,28 @@ A web application developed to simplify examination seating allocation and manag
 - HTML5
 - CSS3
 - JavaScript
+- TypeScript
 - React
 - Next.js
+- Vite
+
+### Backend
+- Node.js
+- Express
+- Python
+- FastAPI
 
 ### CMS & Database
+- PostgreSQL
+- Prisma
+- MongoDB
 - Sanity CMS
 - GROQ
-- MongoDB
 
-### Authentication
+### Authentication & Payments
 - Google OAuth
+- Razorpay
+- Shiprocket (courier integration)
 
 ### Deployment & Tools
 - Git
@@ -78,13 +116,13 @@ A web application developed to simplify examination seating allocation and manag
 
 ## 🤝 Let's Connect
 
-🌐 Portfolio  
+🌐 Portfolio
 https://nagendraas.vercel.app/
 
-💼 LinkedIn  
+💼 LinkedIn
 https://linkedin.com/in/nagendraas612
 
-📧 Email  
+📧 Email
 nagendraas.engineer@gmail.com /
 nagias612@gmail.com
 
