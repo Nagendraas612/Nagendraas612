@@ -117,11 +117,7 @@ My portfolio, with all content managed from an embedded Sanity Studio instead of
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nagendraas612&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nagendraas612/Nagendraas612/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nagendraas612/Nagendraas612/output/github-snake.svg"/>
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Nagendraas612/Nagendraas612/output/github-snake.svg" width="100%"/>
-</picture>
+<!-- Contribution snake goes here once .github/workflows/snake.yml is added and has run once. -->
 
 </div>
 
